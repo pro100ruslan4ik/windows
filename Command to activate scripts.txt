@@ -1,0 +1,2 @@
+start -Verb runas powershell
+Set-ExecutionPolicy RemoteSigned
